@@ -1,0 +1,461 @@
+"","pk","name","latitude","longitude"
+"1",6164,"Chambord / Laurier",45.5329550401632,-73.5841941833496
+"2",6216,"Parc Jeanne Mance (monument George-Étienne Cartier)",45.51496,-73.58503
+"3",6192,"Berri / St-Grégoire",45.529802,-73.591766
+"4",6158,"Gilford / Brébeuf",45.53073,-73.58153
+"5",6140,"Marquette / Rachel",45.5298015824607,-73.5702896118164
+"6",6040,"St-Jacques / St-Pierre",45.5028,-73.55917
+"7",6209,"Milton / Clark",45.51252,-73.57062
+"8",6003,"Evans / Clark",45.511119,-73.567974
+"9",6213,"Duluth / St-Laurent",45.5171,-73.57921
+"10",6008,"Sanguinet / Ste-Catherine",45.512734,-73.5611406
+"11",6155,"Garnier / du Mont-Royal",45.53092,-73.57674
+"12",6118,"Champlain / Ontario",45.5250475372999,-73.5600355267525
+"13",6204,"Milton / Durocher",45.5081439,-73.57477158
+"14",6214,"Square St-Louis",45.51735,-73.56906
+"15",6176,"St-André / Duluth",45.523171,-73.573431
+"16",6188,"Mentana / Marie-Anne",45.525983,-73.577808
+"17",6253,"Lajeunesse / Jean-Talon",45.5397368030449,-73.6142563819885
+"18",6343,"Marquette / Villeray",45.5507371474054,-73.6152219772339
+"19",6211,"Roy / St-Laurent",45.51561,-73.57569
+"20",6221,"du Mont-Royal / Clark",45.51941,-73.58685
+"21",6021,"de l'Hôtel-de-Ville / Sherbrooke",45.5145308386694,-73.5684710741043
+"22",6912,"de Châteaubriand / Beaubien",45.5353406,-73.60365897
+"23",6191,"St-Zotique / Clark",45.531401,-73.612674
+"24",6425,"Ross / de l'Église",45.462742,-73.565845
+"25",6379,"Bannantyne / de l'Église",45.463257,-73.575621
+"26",6179,"Duluth / St-Denis",45.520604232327,-73.575983941555
+"27",6262,"de la Roche /  de Bellechasse",45.5371592253313,-73.5974764823914
+"28",6185,"des Érables / Bélanger",45.5491255,-73.60091239
+"29",6252,"Mozart / St-Laurent",45.53318,-73.61544
+"30",6228,"Waverly / Van Horne",45.527363,-73.607723
+"31",6245,"Bloomfield / Van Horne",45.5225858,-73.61265779
+"32",6248,"St-Dominique / Rachel",45.518593,-73.581566
+"33",6903,"Napoléon /  St-Dominique",45.516777,-73.577784
+"34",6929,"St-André / St-Grégoire",45.53133,-73.59155
+"35",6223,"du Mont-Royal / du Parc",45.517,-73.589
+"36",6232,"Hutchison / Van Horne",45.5250212292128,-73.610737323761
+"37",6718,"Grand Boulevard / Sherbrooke",45.466569,-73.623295
+"38",6433,"Hillside / Ste-Catherine",45.4829,-73.591
+"39",6114,"Métro Papineau (Cartier / Ste-Catherine)",45.52353,-73.55199
+"40",6219,"de l'Hôtel-de-Ville / Roy",45.5173331032578,-73.5744363069534
+"41",6070,"Milton / Université",45.5064484,-73.57634872
+"42",6141,"de Bordeaux / Rachel",45.53227,-73.56828
+"43",6134,"Gascon / Rachel",45.537964,-73.562643
+"44",6208,"Hutchison / des Pins",45.51069,-73.57805
+"45",6908,"de Bellechasse / de St-Vallier",45.5331949357227,-73.6011725664139
+"46",6156,"Marie-Anne / de la Roche",45.5277384137908,-73.5762494802475
+"47",6182,"de Bullion / du Mont-Royal",45.5215,-73.5851
+"48",6092,"Crescent / René-Lévesque",45.49606,-73.57348
+"49",6247,"St-Dominique / St-Zotique",45.5322814567319,-73.6109914630651
+"50",6271,"Casgrain / de Bellechasse",45.529993,-73.604214
+"51",6205,"Milton / du Parc",45.50971,-73.57354
+"52",6278,"Louis-Hébert / St-Zotique",45.55001,-73.59576
+"53",6154,"Marquette / du Mont-Royal",45.53229,-73.57544
+"54",6186,"St-André / Laurier",45.5295590096721,-73.5876018932322
+"55",6157,"de la Roche / du Mont-Royal",45.5287456,-73.57865408
+"56",6097,"Towers / Ste-Catherine",45.492504,-73.581088
+"57",6197,"Bordeaux / Masson",45.5389577556903,-73.5824319720268
+"58",6137,"Gauthier / Papineau",45.5296926009451,-73.5674008727074
+"59",6174,"Roy / St-Denis",45.51908,-73.5727
+"60",6269,"Bercy / Ontario",45.5343109772685,-73.5499691963196
+"61",6266,"Louis-Hébert / Beaubien",45.5481600740156,-73.5920262336731
+"62",6126,"Rouen / Fullum",45.53217,-73.55859
+"63",6324,"de Liège / Lajeunesse",45.545541556277,-73.6347484588623
+"64",6190,"Pontiac / Gilford",45.5267124383564,-73.5848379135132
+"65",6165,"Brébeuf / Laurier",45.53248,-73.58507
+"66",6004,"Hôtel-de-Ville (du Champs-de-Mars / Gosford)",45.5092285196622,-73.5544699430466
+"67",6009,"Ste-Catherine / St-Hubert",45.5153301490627,-73.5591477155685
+"68",6196,"Villeneuve / St-Laurent",45.5212928730281,-73.5893654823303
+"69",6233,"Bernard / Jeanne-Mance",45.5242958728226,-73.6048471927643
+"70",6217,"Vallières / St-Dominique",45.5193960146423,-73.583226818082
+"71",6335,"du Rosaire / St-Hubert",45.54467,-73.621581
+"72",6322,"St-Dominique / Villeray",45.537813,-73.624872
+"73",6344,"St-Dominique / Jean-Talon",45.535189,-73.617459
+"74",6151,"des Érables / du Mont-Royal",45.53565,-73.57172
+"75",6020,"Sanguinet / Ontario",45.514784,-73.565338
+"76",6435,"Victoria Hall",45.4816,-73.6
+"77",6257,"de St-Vallier / St-Zotique",45.536299,-73.607773
+"78",6207,"Ste-Famille / des Pins",45.5128129495348,-73.5770165920258
+"79",6336,"Faillon / St-Hubert",45.5427943530499,-73.6181053519249
+"80",6104,"Wolfe / René-Lévesque",45.5168726468268,-73.5541749000549
+"81",6116,"Plessis / Ontario",45.523584,-73.560941
+"82",6410,"Lajeunesse / Crémazie",45.5464075214817,-73.6384284496307
+"83",6166,"Brébeuf / St-Grégoire",45.5341,-73.58852
+"84",6012,"Métro St-Laurent (de Maisonneuve / St-Laurent)",45.51066,-73.56497
+"85",6119,"Dorion / Ontario",45.52697,-73.558021
+"86",6413,"Square Phillips 2",45.5034500960277,-73.5684040188789
+"87",6261,"Louis Hémon / Rosemont",45.54458,-73.588069
+"88",6235,"St-Dominique / St-Viateur",45.52654331973,-73.5982328653336
+"89",6036,"de la Commune / St-Sulpice",45.5042453,-73.55354458
+"90",6111,"Parthenais / Ste-Catherine",45.5262061379513,-73.5492503643036
+"91",6061,"Ste-Catherine / McGill College",45.50176,-73.57128
+"92",6397,"Marché Maisonneuve",45.5531938974409,-73.5398143529892
+"93",10002,"Métro Charlevoix (Centre / Charlevoix)",45.4782278730914,-73.5696512460709
+"94",6434,"Victoria / de Maisonneuve",45.4774285648326,-73.6001694202423
+"95",6027,"de Maisonneuve / Mansfield",45.5022921,-73.57325211
+"96",6142,"Calixa-Lavallée / Rachel",45.527791,-73.572056
+"97",6018,"St-André / Ontario",45.51889,-73.56353
+"98",6039,"McGill / des Récollets",45.500779,-73.558826
+"99",6152,"Chabot / du Mont-Royal",45.5341343661084,-73.5734921693802
+"100",6169,"Boyer / du Mont-Royal",45.5274261697064,-73.5799180716276
+"101",6750,"des Érables / Rachel",45.5334955551535,-73.5669314861298
+"102",6175,"St-André / Cherrier",45.520578,-73.567733
+"103",6147,"Calixa-Lavallée / Sherbrooke",45.52479,-73.56545
+"104",6026,"de la Commune / Place Jacques-Cartier",45.5076289,-73.55187625
+"105",6249,"Bélanger / St-Denis",45.53696,-73.61199
+"106",6131,"Fullum / Sherbrooke",45.533924,-73.562425
+"107",6043,"Square Victoria",45.50206,-73.56295
+"108",6148,"Émile-Duployé / Sherbrooke",45.52729,-73.56463
+"109",6923,"Marquette / Jean-Talon",45.5473974480098,-73.6076635122299
+"110",6193,"de l'Esplanade / Fairmount",45.521495,-73.596758
+"111",6265,"Parthenais / Laurier",45.539259,-73.577338
+"112",6066,"Mansfield / Ste-Catherine",45.5014018,-73.5718136
+"113",6106,"René-Lévesque / Papineau",45.52114,-73.54926
+"114",6032,"Métro Place-d'Armes (Viger / St-Urbain)",45.50623,-73.55976
+"115",6073,"de Maisonneuve / Aylmer",45.50501,-73.57069
+"116",6330,"de Gaspé / Jarry",45.540627,-73.630089
+"117",6078,"de Maisonneuve / de Bleury",45.50708,-73.56917
+"118",6725,"Métro Monk (Allard / Beaulieu)",45.45085122,-73.5940272
+"119",6927,"Édouard-Montpetit / Stirling",45.50723,-73.615085
+"120",6279,"Louis-Hébert / Bélanger",45.5515823716913,-73.5991555452347
+"121",6108,"Logan / Fullum",45.5284486935141,-73.5510849952698
+"122",6267,"de Bordeaux / Beaubien",45.54475,-73.5949
+"123",6230,"Waverly / St-Viateur",45.5240252711522,-73.6004215478897
+"124",6366,"Wilderton  / Van Horne",45.510042,-73.624835
+"125",6014,"St-Denis / de Maisonneuve",45.513917296074,-73.5607650876045
+"126",6902,"Montcalm / Ontario",45.5210937,-73.56225103
+"127",6123,"Alexandre-de-Sève / la Fontaine",45.523217,-73.558187
+"128",6264,"Chabot / de Bellechasse",45.5427,-73.59212
+"129",6100,"Mackay /de Maisonneuve (Sud)",45.49659,-73.57851
+"130",6394,"Valois / Ontario",45.54730353,-73.5438269
+"131",6234,"Bernard / Clark",45.52697,-73.60261
+"132",6201,"Villeneuve / de l'Hôtel-de-Ville",45.5235254063103,-73.587509393692
+"133",6361,"1ère avenue / Beaubien",45.550476,-73.590446
+"134",6117,"Robin / de la Visitation",45.52087,-73.55922
+"135",6333,"Leman / de Chateaubriand",45.547218,-73.631103
+"136",6334,"Lajeunesse / Jarry",45.543583,-73.6284
+"137",6042,"de la Gauchetière / Robert-Bourassa",45.500675,-73.565354
+"138",6406,"Marché Atwater",45.4802082280002,-73.577598631382
+"139",6065,"de la Montagne / Sherbrooke",45.4996771,-73.57884854
+"140",6031,"St-Antoine / St-François-Xavier",45.50449,-73.5592
+"141",6315,"Lacombe / de la Côte-des-Neiges",45.4968505432976,-73.6233195662498
+"142",6132,"Larivière / de Lorimier",45.5291552062457,-73.559410572052
+"143",6377,"Grand Trunk / Hibernia",45.47968,-73.56385
+"144",6729,"St-André / de Maisonneuve",45.517062,-73.559781
+"145",6229,"Coloniale / du Mont-Royal",45.5211556858548,-73.5855889320374
+"146",6048,"Queen / Ottawa",45.4979738,-73.55614096
+"147",6049,"Queen / Wellington",45.497595054136,-73.5552370548248
+"148",6187,"Resther / du Mont-Royal",45.5256432242645,-73.581748008728
+"149",6083,"Square Phillips",45.5040948877268,-73.5686963796616
+"150",6323,"Guizot / St-Laurent",45.5396315981042,-73.6344480514526
+"151",6705,"5e avenue / Bannantyne",45.456365,-73.57614
+"152",6426,"Willibrord / Verdun",45.459707,-73.571438
+"153",6745,"d'Outremont / Ogilvy",45.526856,-73.626672
+"154",6726,"Hamel / Sauvé",45.560742,-73.65041
+"155",6138,"Gauthier / De Lorimier",45.531818,-73.565317
+"156",6034,"St-Urbain / René-Lévesque",45.5079,-73.563112
+"157",6393,"Dézéry / Ontario",45.5409439452012,-73.5471421480179
+"158",6386,"Métro Préfontaine (Moreau / Hochelaga)",45.5414350841351,-73.5543143749237
+"159",6161,"Cartier / St-Joseph",45.53576,-73.57867
+"160",6112,"Montcalm / de Maisonneuve",45.519157,-73.55786
+"161",6057,"Peel / avenue des Canadiens de Montréal",45.497697,-73.568646
+"162",6436,"Côte St-Antoine / Clarke",45.4864520964639,-73.5952341556549
+"163",6314,"de Lanaudière / Marie-Anne",45.529219,-73.574777
+"164",6926,"Marie-Anne / St-Hubert",45.524634,-73.578755
+"165",6121,"Rouen / du Havre",45.5348637251336,-73.5554545932064
+"166",6341,"Regina / Verdun",45.467369,-73.570769
+"167",6427,"Rushbrooke /  Caisse",45.4706964260466,-73.5654224082828
+"168",6050,"de la Commune / McGill",45.4986731,-73.55256289
+"169",6168,"Marmier / St-Denis",45.530871318676,-73.5983455181122
+"170",6153,"Cartier / Marie-Anne",45.532674,-73.571776
+"171",6360,"8e avenue / Beaubien",45.553215,-73.58752
+"172",6210,"Métro Sauvé (Sauvé / Berri)",45.5506920684198,-73.6563670635223
+"173",6183,"Laval / du Mont-Royal",45.5224129092166,-73.5841298103333
+"174",6064,"de Maisonneuve / Stanley",45.50038,-73.57507
+"175",6053,"Belmont / Beaver Hall",45.502326,-73.565138
+"176",6280,"Fairmount / St-Dominique",45.5245049892375,-73.5941424965858
+"177",6212,"Duluth / de l'Esplanade",45.5151717444882,-73.5810023546219
+"178",6218,"Prince-Arthur / St-Urbain",45.5126137,-73.57372552
+"179",6328,"Drolet / Villeray",45.5401538635512,-73.623531460762
+"180",6046,"de la Gauchetière / Mansfield",45.49871,-73.56671
+"181",6059,"Metcalfe / Ste-Catherine",45.5006847394223,-73.5721564292908
+"182",6023,"de la Commune / Berri",45.51086,-73.54983
+"183",6712,"LaSalle / Crawford",45.4379138006523,-73.5827404260635
+"184",6222,"Jeanne Mance / du Mont-Royal",45.5176432,-73.5889283
+"185",6068,"Mansfield / Sherbrooke",45.50297,-73.57505
+"186",6079,"Hutchison/ Prince-Arthur",45.509864,-73.576105
+"187",6277,"Elsdale/ Louis-Hebert",45.5491803237649,-73.5938581824303
+"188",6215,"St-Cuthbert / St-Urbain",45.51494,-73.57821
+"189",6411,"Clark / Prince-Arthur",45.513338,-73.57295
+"190",6250,"Henri-Julien / Jean-Talon",45.53707,-73.61529
+"191",6717,"de Kent / Victoria",45.494805,-73.638772
+"192",6913,"Drolet / Beaubien",45.533348,-73.605834
+"193",6171,"Wolfe / Robin",45.5195,-73.560269
+"194",6744,"Hamilton / Jolicoeur",45.456355,-73.597557
+"195",6707,"Drake / de Sève",45.4563514767204,-73.5822924971581
+"196",6396,"Métro Pie-IX (Pierre-de-Coubertin / Pie-IX)",45.553879,-73.551761
+"197",6202,"Ste-Famille / Sherbrooke",45.510016,-73.570654
+"198",6422,"Fleury / Lajeunesse",45.5536,-73.6616
+"199",6901,"Ste-Catherine / St-Denis",45.5138300451454,-73.5604324936867
+"200",6310,"de Darlington / de la Côte-Ste-Catherine",45.5054032470202,-73.6211657524109
+"201",6415,"Wilson / Sherbrooke",45.4703,-73.6162
+"202",6709,"Le Caron / Marc-Sauvalle",45.461685,-73.584039
+"203",6206,"Prince-Arthur / du Parc",45.51059,-73.57547
+"204",6738,"Union / René-Lévesque",45.50233,-73.566497
+"205",6159,"Ann / William",45.4958943917549,-73.5600972175598
+"206",6710,"Georges-Baril / Fleury",45.558457,-73.65884
+"207",6011,"St-André / St-Antoine",45.5140873,-73.55230004
+"208",6184,"Métro Mont-Royal (Rivard / du Mont-Royal)",45.524673,-73.58255
+"209",6063,"Drummond / de Maisonneuve",45.49947,-73.57591
+"210",6001,"Hôtel-de-Ville 2 (du Champs-de-Mars / Gosford)",45.5093102855517,-73.5544310510159
+"211",6340,"De La Roche / Everett",45.544867,-73.614841
+"212",6720,"Ontario / Viau",45.5594818,-73.535496
+"213",6015,"Berri / de Maisonneuve",45.515299,-73.561273
+"214",6084,"Lambert-Closse / Tupper",45.489609,-73.582445
+"215",6402,"Square Sir-Georges-Etienne-Cartier / Ste-Émilie",45.4726680085155,-73.585389778018
+"216",6313,"Palm / St-Remi",45.470303,-73.589848
+"217",6149,"Chapleau / du Mont-Royal",45.53867,-73.56936
+"218",6742,"Briand / Carron",45.462362,-73.59665
+"219",6105,"Plessis / René-Lévesque",45.519376,-73.55195135
+"220",6033,"16e avenue / Beaubien",45.5584814059522,-73.5833036899567
+"221",6331,"Guizot / St-Denis",45.543376,-73.632267
+"222",6099,"Bishop / de Maisonneuve",45.4974109543015,-73.5782705247402
+"223",6160,"Garnier / St-Joseph",45.5329774553515,-73.5812222957611
+"224",6067,"de Maisonneuve / Robert-Bourassa",45.503475,-73.572103
+"225",6199,"Clark / St-Viateur",45.5251715609733,-73.5993754863739
+"226",6921,"Augustin-Cantin / Shearer",45.48401829,-73.5634366
+"227",6198,"Hélène-Baillargeon / St-Denis",45.52974,-73.59527
+"228",6270,"Fabre / St-Zotique",45.543541,-73.600982
+"229",6133,"Terrasse Mercure / Fullum",45.535614,-73.566014
+"230",6735,"François-Perrault / L.-O.-David",45.561396,-73.601544
+"231",6047,"University / Prince-Arthur",45.5076616957654,-73.5788599218358
+"232",6087,"Notre-Dame / de la Montagne",45.4930290125837,-73.564817905426
+"233",6345,"Louis-Hémon / Villeray",45.554931,-73.610711
+"234",6246,"Métro Outremont (Wiseman / Van Horne)",45.520294969655,-73.6148236691952
+"235",6429,"Place du Commerce",45.46714,-73.54259
+"236",6029,"Bel Air / St-Antoine",45.482779,-73.58452544
+"237",6178,"Rivard / Rachel",45.5222776,-73.5775906
+"238",6038,"McGill / Place d'Youville",45.49975,-73.55566
+"239",6274,"de la Roche / St-Joseph",45.531164,-73.583695
+"240",6139,"des Érables / Gauthier",45.53240768,-73.5647763
+"241",6103,"Lespérance / Rouen",45.538799,-73.552496
+"242",6273,"Cartier / Bélanger",45.546939,-73.602616
+"243",6075,"University / des Pins",45.508356,-73.580498
+"244",6017,"Square Ahmerst / Wolfe",45.52106924,-73.5637571
+"245",6432,"de Maisonneuve / Greene",45.48697062,-73.58929306
+"246",6195,"de Bullion / St-Joseph",45.5240365462478,-73.5901433229446
+"247",6022,"Angus (Molson / William-Tremblay)",45.5417292018587,-73.5654938220978
+"248",6739,"de Repentigny / Sherbrooke",45.58077,-73.544766
+"249",6086,"Shannon / Ottawa",45.49457934841,-73.5587561130524
+"250",6748,"Greene / St-Ambroise",45.4787958452455,-73.5764238238335
+"251",6110,"Poupart / Ste-Catherine",45.529033,-73.54641
+"252",6346,"Nicolet / Ste-Catherine",45.5445935252322,-73.537794649601
+"253",6150,"Messier / du Mont-Royal",45.53711414,-73.5710031
+"254",6041,"St-Jacques / Gauvin",45.500674,-73.561082
+"255",6733,"Rousselot / Villeray",45.548931,-73.616837
+"256",6350,"Island / Centre",45.4814908138888,-73.5647535324097
+"257",6052,"De la Commune / King",45.4980302,-73.55266482
+"258",6162,"Fullum / St-Joseph",45.5398326,-73.57555881
+"259",6925,"des Écores / Jean-Talon",45.5524426091349,-73.603001832962
+"260",6275,"Chambord / Jean-Talon",45.544828,-73.610458
+"261",6080,"Mackay / René-Lévesque",45.4944993237821,-73.57417345047
+"262",6375,"Métro Place St-Henri (St-Ferdinand / St-Jacques)",45.477249,-73.587238
+"263",6006,"18e avenue / Rosemont",45.5578954575295,-73.5765291005373
+"264",6706,"Beatty / Verdun",45.450837,-73.572446
+"265",6332,"de Gaspé / de Liège",45.542579,-73.636557
+"266",6170,"de Mentana / Laurier",45.530046,-73.58677
+"267",6095,"Chomedey / de Maisonneuve",45.4917542,-73.58397156
+"268",6231,"St-Viateur/Parc",45.5222331036956,-73.6020818352699
+"269",6407,"Métro Lionel-Groulx (Lionel-Groulx / Charlevoix)",45.48392802,-73.57731164
+"270",6259,"Dandurand / de Lorimier",45.540881,-73.584157
+"271",6037,"St-Nicolas / Place d'Youville",45.501974378779,-73.5551565885544
+"272",6305,"Davaar / de la Côte-Ste-Catherine",45.514379,-73.610871
+"273",6224,"Villeneuve / du Parc",45.51829,-73.59235
+"274",6093,"Atwater / Sherbrooke",45.4913217488607,-73.5878098011017
+"275",6904,"Fabre / Beaubien",45.542055,-73.597793
+"276",6711,"Alexandra / Waverly",45.531938,-73.617842
+"277",6307,"Laval / Rachel",45.520018,-73.579463
+"278",6203,"Hutchison / Sherbrooke",45.50781,-73.57208
+"279",6098,"Bishop / Ste-Catherine",45.49642,-73.57616
+"280",6316,"Parc Jean-Brillant (Swail / Decelles)",45.497011,-73.618575
+"281",6395,"Pierre-de-Coubertin / Aird",45.55896,-73.548687
+"282",6327,"Faillon / St-Denis",45.53985704,-73.62038255
+"283",6076,"Ville-Marie / Ste-Catherine",45.5580626033683,-73.5294075967977
+"284",6732,"Fortune/wellington",45.477923,-73.559038
+"285",6281,"Resther / St-Joseph",45.5277271,-73.58628362
+"286",6058,"Cypress / Peel",45.4993255102846,-73.5717675089836
+"287",6025,"Notre-Dame / St-Gabriel",45.5071439192841,-73.5551190376282
+"288",6741,"Notre-Dame / Chatham",45.4869185745508,-73.5694286227226
+"289",6746,"Métro Acadie (de l'Acadie / Beaumont)",45.5234126542283,-73.623526096344
+"290",6412,"Complexe sportif Claude-Robillard (Émile-Journault)",45.553262,-73.638615
+"291",6727,"de Montmorency / Richardson",45.4848956603864,-73.5601186752319
+"292",6007,"de l'Hôtel-de-Ville / Ste-Catherine",45.5116400935711,-73.5621839761734
+"293",5002,"St-Charles / Châteauguay",45.5332,-73.5156
+"294",6309,"5e avenue / Verdun",45.456049,-73.571877
+"295",6302,"Stuart / de la Côte-Ste-Catherine",45.5153841251581,-73.6064082384109
+"296",6405,"Duvernay / Charlevoix",45.48203995,-73.57486278
+"297",6085,"Notre-Dame / Peel",45.4952,-73.56328
+"298",6088,"Guy / Notre-Dame",45.489951,-73.567091
+"299",6089,"St-Jacques / Guy",45.4914147310397,-73.5699549879064
+"300",6312,"de Kent / de la Côte-des-Neiges",45.501302,-73.633161
+"301",6734,"Lajeunesse / Villeray (place Tapéo)",45.54211889,-73.6225471
+"302",6424,"Président-Kennedy / McGill College",45.503063,-73.573986
+"303",6127,"Henri-Julien / de Castelneau",45.537877,-73.618323
+"304",6304,"Rockland / Lajoie",45.515617,-73.614991
+"305",6241,"Querbes / Laurier",45.51745902334,-73.5979270935059
+"306",6715,"Natatorium (LaSalle / Rolland)",45.444433,-73.575788
+"307",6329,"Gounod / St-Denis",45.5417657169657,-73.6261278390884
+"308",6702,"Chauveau / de l'Assomption",45.569789,-73.548081
+"309",6388,"d'Orléans / Hochelaga",45.550668,-73.549502
+"310",6338,"Boyer / Jarry",45.547283,-73.625377
+"311",6306,"du Mont-Royal / Vincent-d'Indy",45.510086,-73.611429
+"312",6408,"Métro George-Vanier (St-Antoine / Canning)",45.4891,-73.57656
+"313",6220,"Laval / Duluth",45.5192369096477,-73.5772150754929
+"314",6251,"de Gaspé / Dante",45.534377,-73.612278
+"315",6276,"Chambord / Bélanger",45.5429830301748,-73.6063814163208
+"316",6714,"LaSalle / Sénécal",45.4344335345324,-73.5866940021515
+"317",6062,"Drummond / Ste-Catherine",45.4986393033043,-73.5742270946503
+"318",6130,"Sherbrooke / Frontenac",45.5367,-73.56081
+"319",6917,"Basile-Routhier / Chabanel",45.5499332334017,-73.6476445198059
+"320",6128,"Hogan / Ontario",45.5352954803803,-73.5511600971222
+"321",6268,"Chambord / Beaubien",45.5399321831267,-73.5993432998657
+"322",5007,"Métro Longueuil - Université de Sherbrooke",45.523854,-73.519677
+"323",6747,"Waverly / St-Zotique",45.5306,-73.614616
+"324",6125,"Ellendale / Côte-des-Neiges",45.499757,-73.629298
+"325",6724,"Square Sir-Georges-Étienne-Cartier / Léa Roback",45.471926,-73.58247
+"326",6403,"Georges-Vanier / Notre-Dame",45.4848591377443,-73.5715851187706
+"327",6301,"Parc Outremont (Bloomfield / Elmwood)",45.518215,-73.603251
+"328",6737,"Jacques-Cassault / Christophe-Colomb",45.552123,-73.630103
+"329",6716,"Francis / Fleury",45.563947,-73.655573
+"330",6703,"Jardin Botanique (Pie-IX / Sherbrooke)",45.5552052399399,-73.5558230808237
+"331",6916,"Parc du Pélican (2e avenue / St-Joseph)",45.544513,-73.571564
+"332",6414,"Laporte / Guay",45.4800734232711,-73.5854789614677
+"333",6381,"Omer-Lavallée / Midway",45.5457759528664,-73.5621745884418
+"334",6404,"Quesnel / Vinet",45.485889,-73.577514
+"335",6225,"Villeneuve / St-Urbain",45.520188,-73.590559
+"336",6918,"9e avenue / Dandurand",45.550769,-73.57711
+"337",6409,"Lionel-Groulx / George-Vanier",45.4862786258416,-73.5735994577408
+"338",6384,"Darling / Sherbrooke",45.545425,-73.556527
+"339",6115,"Benny / Monkland",45.466965,-73.631664
+"340",6919,"10e Avenue / Rosemont",45.552649,-73.581185
+"341",6380,"Parc J.-Arthur-Champagne (Chambly / du Mont-Royal)",45.551584,-73.561916
+"342",6704,"19e avenue / St-Zotique",45.561594,-73.585643
+"343",5006,"Collège Édouard-Montpetit",45.5372260381258,-73.4950670599937
+"344",6364,"Chambly / Rachel",45.549910693591,-73.5582625865936
+"345",6303,"Dunlop / Van Horne",45.514905,-73.619682
+"346",6339,"Harvard / Monkland",45.4743,-73.6237
+"347",6428,"Berlioz / Boul de l'Ile des Soeurs",45.459593,-73.544377
+"348",6349,"Ryde / Charlevoix",45.4757434,-73.5646007
+"349",6101,"Métro Villa Maria (Décarie / Monkland)",45.479483,-73.61979
+"350",6356,"Monkland / Girouard",45.4771,-73.6212
+"351",5004,"St-Charles / Charlotte",45.539824,-73.508752
+"352",6263,"Hampton / Monkland",45.4711615951775,-73.6272060871124
+"353",6091,"Joseph Manceau / René-Lévesque",45.4917217302475,-73.576889513206
+"354",6713,"30e avenue / St-Zotique",45.56822507,-73.57943594
+"355",6928,"Louis-Colin / McKenna",45.500035,-73.618105
+"356",6072,"Metcalfe / de Maisonneuve",45.5017149493286,-73.5741305351257
+"357",6107,"St-Mathieu /Ste-Catherine",45.493718,-73.579186
+"358",6910,"Boyer / Beaubien",45.537041,-73.602026
+"359",6907,"Boyer / Rosemont",45.534136,-73.595478
+"360",6181,"Clark / Rachel",45.5173538,-73.58212888
+"361",6094,"de Gaspé / Fairmount",45.525669,-73.593016
+"362",6102,"Lincoln / du Fort",45.493034,-73.583836
+"363",6044,"Roy / St-Christophe",45.5214607296648,-73.5706141591072
+"364",6024,"des Érables / Sherbrooke",45.531367,-73.562624
+"365",6177,"St-Hubert / Rachel",45.5235066,-73.57641309
+"366",6254,"Boyer / Bélanger",45.54006,-73.60897
+"367",6389,"Boyer / Jean-Talon",45.541484,-73.612441
+"368",6173,"Berri / Cherrier",45.5191458,-73.5692414
+"369",6096,"Lucien L'Allier / St-Jacques",45.4935691613398,-73.5685756802559
+"370",6420,"Trans Island / Queen-Mary",45.484489,-73.628834
+"371",5005,"St-Charles / St-Sylvestre",45.536408,-73.512776
+"372",6255,"Boyer / St-Zotique",45.53848,-73.60556
+"373",5003,"Place Longueuil",45.5294,-73.5178
+"374",6180,"Place de la paix ( Pl. du marché / St-Dominique )",45.5096853,-73.56231675
+"375",6368,"10e avenue / Masson",45.5503164088002,-73.5733580589294
+"376",6129,"de Bordeaux / Sherbrooke",45.5300270607881,-73.5631763935089
+"377",6728,"Champagneur / Jean-Talon",45.526904,-73.624331
+"378",6363,"Côte St-Antoine / Royal",45.4688,-73.6198
+"379",6236,"Laurier / Bordeaux",45.5372587986761,-73.5791704058647
+"380",6260,"Dandurand / Papineau",45.538589,-73.586302
+"381",6367,"3e avenue / Dandurand",45.547362,-73.579221
+"382",6369,"West Broadway / Sherbrooke",45.4563582905166,-73.6401302745799
+"383",6701,"Marseille / Viau",45.5639212,-73.5489124
+"384",6743,"St-Marc / Sherbrooke",45.494514,-73.583368
+"385",6719,"Park Row O / Sherbrooke",45.4607293635325,-73.6340725421906
+"386",6237,"de Lanaudière / Gilford",45.532013,-73.580541
+"387",6081,"St-Alexandre / Ste-Catherine",45.50537693,-73.5676195
+"388",6398,"Desjardins / Ontario",45.551119,-73.540764
+"389",6387,"Métro Joliette  (Joliette / Hochelaga)",45.547179,-73.551739
+"390",6002,"Ste-Catherine / Dézéry",45.5392302969821,-73.541082367301
+"391",6391,"Aylwin / Ontario",45.544136,-73.545609
+"392",6051,"de Gaspé / Marmier",45.529686,-73.601728
+"393",6060,"Mansfield / René-Lévesque",45.50015,-73.56928
+"394",6136,"Métro Laurier (Rivard / Laurier)",45.52761627,-73.5891147
+"395",6371,"4e avenue / Masson",45.546978,-73.575515
+"396",6722,"Bossuet / Pierre-de-Coubertin",45.5737330452177,-73.5394462198019
+"397",6906,"de St-Vallier / Rosemont",45.5319173,-73.59798342
+"398",6370,"d'Orléans / Masson",45.557192,-73.569847
+"399",6143,"Rachel / Brébeuf",45.52689,-73.57264
+"400",6417,"Desjardins / Hochelaga",45.55325,-73.54822
+"401",6145,"du Parc-La Fontaine / Duluth",45.5245656510569,-73.5720786452293
+"402",6721,"Cadillac / Sherbrooke",45.5771359501411,-73.5462892055511
+"403",6146,"du Parc-La Fontaine / Roy",45.5229073811856,-73.5683637857437
+"404",6700,"de la Salle / Ste-Catherine",45.550056,-73.534576
+"405",6905,"Parc Rosemont (Dandurand / d'Iberville)",45.544377,-73.581018
+"406",6362,"1ère avenue / Rosemont",45.547997,-73.58523
+"407",6357,"12e avenue / St-Zotique",45.556905,-73.58925
+"408",6416,"Notre-Dame-de-Grâce / Décarie",45.477313,-73.615327
+"409",6272,"Bordeaux / St-Zotique",45.5464056430467,-73.5984206199646
+"410",6915,"Alma / Beaubien",45.5323720569252,-73.6064324856852
+"411",6163,"Marquette / Laurier",45.53543,-73.5822
+"412",6200,"Maguire / St-Laurent",45.52457,-73.59588
+"413",6358,"1ère  avenue /St-Zotique",45.5519704942231,-73.5937750339508
+"414",6383,"Bourbonnière / du Mont-Royal",45.5535707396711,-73.560494184494
+"415",6113,"Alexandre-DeSève / de Maisonneuve",45.5219,-73.55534
+"416",6749,"St-Jacques / St-Laurent",45.506445,-73.556352
+"417",6418,"de Vendôme / de Maisonneuve",45.4742236950319,-73.603720664978
+"418",6385,"Bordeaux /Gilford",45.536178,-73.57641
+"419",6503,"Métro Parc  (Ogilvy / Hutchison)",45.530351301736,-73.6243924498558
+"420",6311,"Drolet / St-Zotique",45.534795,-73.609546
+"421",6167,"Marquette / St-Grégoire",45.53703,-73.58584
+"422",6355,"Ontario / Sicard",45.5566,-73.5373
+"423",6347,"Métro St-Michel (Shaughnessy / St-Michel)",45.559199,-73.599658
+"424",6243,"Bloomfield / Bernard",45.52068774,-73.6084279
+"425",6924,"de Bordeaux / Jean-Talon",45.5497040782386,-73.6055123806
+"426",6372,"1ère avenue / Masson",45.5451997,-73.57645065
+"427",6258,"Parc Père-Marquette (Chambord / Rosemont)",45.5370258343478,-73.5931661725044
+"428",6082,"6e avenue / Rosemont",45.550613,-73.582883
+"429",6189,"Chabot / Everett",45.550697703295,-73.6095303297043
+"430",6708,"de la Gauchetière / de Bleury",45.504561,-73.56279
+"431",6374,"Laurier / 15e avenue",45.553408,-73.569531
+"432",6226,"Hôpital Maisonneuve-Rosemont (Rosemont / Chatelain)",45.575707,-73.561562
+"433",6731,"28e avenue / Rosemont",45.564353,-73.571244
+"434",6423,"Hôpital général juif",45.496302,-73.629822
+"435",6401,"des Seigneurs / Notre-Dame",45.4876927014131,-73.5690397024155
+"436",6373,"7e avenue / St-Joseph",45.5472266452507,-73.5698698461056
+"437",6090,"Métro Lucien-L'Allier  (Lucien l'Allier / Argyle)",45.49486,-73.57108
+"438",6421,"Cartier / Rosemont",45.541198,-73.590943
+"439",6376,"16e avenue / St-Joseph",45.5529230973155,-73.5657519847155
+"440",6005,"Metcalfe / Square Dorchester",45.5002335466663,-73.5711264610291
+"441",6419,"Beaucourt / de la Côte-Ste-Catherine",45.491513,-73.633649
+"442",6019,"Berri / Sherbrooke",45.5179101,-73.56714338
+"443",6723,"26e avenue / Beaubien",45.564944,-73.577639
+"444",6730,"35e avenue / Beaubien",45.570081,-73.573047
+"445",6502,"Casino de Montréal",45.5063732,-73.52457672
+"446",6501,"Métro Jean-Drapeau",45.5120135,-73.53254691
+"447",6227,"de l'Esplanade / Laurier",45.5211162209895,-73.5947835445404
+"448",6736,"Basile-Routhier / Gouin",45.5567079151363,-73.6706337332726
+"449",6504,"La Ronde",45.521769,-73.534859
+"450",6194,"Tupper / Atwater",45.488854774179,-73.5835933685303
+"451",6321,"Gary-Carter / St-Laurent",45.5361232058831,-73.622445166111
+"452",6359,"Parc Plage",45.5026022682979,-73.5275030136108
+"453",6013,"Sanguinet / de Maisonneuve",45.51339,-73.56255
+"454",6354,"Marcil / Sherbrooke",45.471743,-73.613924
+"455",6109,"Quai de la navette fluviale",45.5134127600556,-73.5382533073425
+"456",6124,"Poupart / Ontario",45.531834,-73.553478
+"457",6122,"Logan / d'Iberville",45.53057,-73.54913
+"458",6016,"Jacques-Le Ber / de la Pointe Nord",45.472503,-73.539285
+"459",6240,"Hudson / de Kent",45.505973,-73.629593
+"460",6120,"Ontario / du Havre",45.5336609,-73.5521968
